@@ -17,9 +17,10 @@
 
 ## 3. Adding component documentation
 * Add proper comments to your component, RCL uses this comments to display information about components.
-* Component level comments
+* Component level comments  
 `
-/** Navigation Comonent */
+/** Navigation Comonent */   
+
 export class Nav extends Component { }`
 
 
