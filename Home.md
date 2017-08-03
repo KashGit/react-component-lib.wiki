@@ -1,0 +1,3 @@
+# React Components Library(RCL)   
+
+RCL provides a set of reusable, well-tested, and accessible UI components based upon react best practices. Generally when we design interfaces we break down common design elements into smaller components. This is where RCL helps developers to reuse components as these components are well defined and well tested. This means faster development, less bugs and better optimization of code.
